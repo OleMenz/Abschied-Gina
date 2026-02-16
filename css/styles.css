@@ -122,7 +122,8 @@ body{
 .names li:hover{
   transform: translateY(-2px);
   background-color: #F5DA8C;
-  transition: all 0.2s ease-in;
+  transition: all 0.1s ease-in;
 }
+
 
 
